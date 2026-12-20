@@ -212,3 +212,5 @@ The public module is named `nlp`; TF-IDF remains available through APIs such as
 ## License
 
 MIT
+
+<img src="https://cheeseonamonkey.goatcounter.com/count?p=/readme/nim-nlp" alt="">
